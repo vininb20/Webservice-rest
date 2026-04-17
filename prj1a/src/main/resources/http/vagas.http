@@ -1,0 +1,5 @@
+### Listar vagas
+GET http://localhost:8080/vagas
+
+### Buscar vaga 1
+GET http://localhost:8080/vagas/1

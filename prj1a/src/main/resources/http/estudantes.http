@@ -1,0 +1,5 @@
+### Listar estudantes
+GET http://localhost:8080/estudantes
+
+### Buscar estudante 1
+GET http://localhost:8080/estudantes/1

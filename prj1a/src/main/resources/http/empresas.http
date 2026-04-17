@@ -1,0 +1,15 @@
+### Listar todas as empresas
+GET http://localhost:8080/empresas
+
+### Buscar empresa 1
+GET http://localhost:8080/empresas/1
+
+### Criar empresa
+POST http://localhost:8080/empresas
+Content-Type: application/json
+
+{
+  "nome": "Teste Empresa",
+  "cnpj": "99.999.999/0001-99",
+  "emailContato": "teste@empresa.com"
+}
